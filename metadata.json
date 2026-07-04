@@ -1,0 +1,6 @@
+{
+  "name": "Google Play Store Style App Store",
+  "description": "A production-ready App Store styled like Google Play Store with dynamic search, real-time reviews, and developer dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
